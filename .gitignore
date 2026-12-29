@@ -1,0 +1,10 @@
+# Personal files, never upload these
+user/
+chats.json
+about.js
+key.js
+# Downloaded by Setup
+runtime/
+models/
+app/vendor/
+*.part
